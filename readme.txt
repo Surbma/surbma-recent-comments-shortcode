@@ -3,9 +3,9 @@ Contributors: Surbma, CherryPickStudios
 Donate link: https://surbma.com/donate/
 Tags: comments, recent comments, shortcode
 Requires at least: 5.1
-Tested up to: 6.2
-Stable tag: 2.0
-Requires PHP: 7.0
+Tested up to: 7.0
+Stable tag: 2.0.1
+Requires PHP: 7.4
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -50,6 +50,12 @@ Because you have to enable this function. By default, Wordpress does not allow y
 It is the reverse version of my last name. ;)
 
 == Changelog ==
+
+= 2.0.1 =
+
+Release date: 2026-04-12
+
+- SECURITY - Sanitize shortcode attributes and escape all output to prevent stored cross-site scripting (reported by Wordfence).
 
 = 2.0 =
 
