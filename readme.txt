@@ -3,11 +3,11 @@ Contributors: Surbma, CherryPickStudios
 Donate link: https://surbma.com/donate/
 Tags: comments, recent comments, shortcode
 Requires at least: 5.1
-Tested up to: 7.0
-Stable tag: 2.0.1
+Tested up to: 7.2
+Stable tag: 2.0.2
 Requires PHP: 7.4
-License: GPLv2
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 A simple shortcode to display recent comments.
 
@@ -43,13 +43,17 @@ IMPORTANT! This (or any other) shortcode is working only in a widget, if you or 
 
 = Why doesn't work the shortcode in a text widget? =
 
-Because you have to enable this function. By default, Wordpress does not allow you to use shortcodes in widgets. I'm not giving any description how you can do it, because there are a lot of posts out there. You can do a search for this: wordpress enable shortcodes in widgets
+Because you have to enable this function. By default, WordPress does not allow you to use shortcodes in widgets. I'm not giving any description how you can do it, because there are a lot of posts out there. You can do a search for this: wordpress enable shortcodes in widgets
 
 = What does Surbma mean? =
 
 It is the reverse version of my last name. ;)
 
 == Changelog ==
+
+= 2.0.2 =
+
+- TWEAK - Plugin Check compliance cleanup: tested up to WordPress 7.2, license headers, removed unused textdomain loading, and updated the direct-access check.
 
 = 2.0.1 =
 

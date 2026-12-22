@@ -5,25 +5,21 @@ Plugin Name: Surbma | Recent Comments Shortcode
 Plugin URI: https://surbma.com/wordpress-plugins/
 Description: A simple shortcode to display recent comments.
 
-Version: 2.0.1
+Version: 2.0.2
 
 Author: Surbma
 Author URI: https://surbma.com/
 
-License: GPLv2
+Requires at least: 5.1
+Requires PHP: 7.4
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Text Domain: surbma-recent-comments-shortcode
-Domain Path: /languages/
 */
 
 // Prevent direct access to the plugin
-if ( !defined( 'ABSPATH' ) ) exit( 'Good try! :)' );
-
-// Localization
-function surbma_recent_comments_shortcode_init() {
-	load_plugin_textdomain( 'surbma-recent-comments-shortcode', false, plugin_basename( dirname( __FILE__ ) ) . '/languages' );
-}
-add_action( 'plugins_loaded', 'surbma_recent_comments_shortcode_init' );
+defined( 'ABSPATH' ) || exit;
 
 function surbma_recent_comments_shortcode_shortcode( $atts ) {
 	$atts = shortcode_atts(
